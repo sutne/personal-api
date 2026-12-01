@@ -1,9 +1,9 @@
-.vscode
-node_modules
-scripts
 .env
 .gitignore
-.prettierrc
-package-lock.json
 README.md
-temp*
+biome.json
+.vscode
+.github
+.mise
+node_modules
+scripts

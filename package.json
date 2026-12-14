@@ -2,9 +2,9 @@
   "devDependencies": {
     "@biomejs/biome": "2.6.8",
     "@types/node": "26.6.6",
-    "@vercel/node": "32.0.0",
+    "@vercel/node": "40.0.0",
     "psn-api": "2.18.1",
     "typescript": "6.0.3",
-    "vercel": "67.0.0"
+    "vercel": "69.1.0"
   }
 }
